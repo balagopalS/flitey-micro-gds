@@ -1,0 +1,2 @@
+-- Initial baseline migration for Flitey Micro GDS.
+-- Airline master data, inventory, and reservation tables will be added in subsequent migrations.
