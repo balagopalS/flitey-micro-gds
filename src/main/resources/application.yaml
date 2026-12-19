@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: flitey-micro-gds
